@@ -1,0 +1,147 @@
+* {
+    font-family: "Noto Sans", "Font Awesome 6 Free", sans-serif;
+    font-size: 13px;
+}
+
+/* ==========================================
+   WAYBAR - EFECTO VIDRIO
+   ========================================== */
+
+window#waybar {
+    background: rgba(15, 15, 20, 0.55);
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 12px;
+}
+
+/* ==========================================
+   MÓDULOS
+   ========================================== */
+
+#workspaces,
+#window,
+#network,
+#pulseaudio,
+#backlight,
+#battery,
+#clock,
+#custom-bluetooth,
+#custom-power {
+    padding: 0 10px;
+    margin: 0;
+}
+
+/* ==========================================
+   WORKSPACES
+   ========================================== */
+
+#workspaces button {
+    padding: 0 7px;
+    margin: 0 2px;
+
+    border: none;
+    border-radius: 7px;
+
+    background: transparent;
+    color: rgba(255, 255, 255, 0.45);
+
+    transition: all 0.2s ease;
+}
+
+#workspaces button.active {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.14);
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#workspaces button:hover {
+    background: rgba(255, 255, 255, 0.10);
+    color: #ffffff;
+}
+
+/* ==========================================
+   VENTANA ACTIVA
+   ========================================== */
+
+#window {
+    color: rgba(255, 255, 255, 0.72);
+}
+
+/* ==========================================
+   ICONOS / INFORMACIÓN
+   ========================================== */
+
+#network,
+#pulseaudio,
+#backlight,
+#battery,
+#clock,
+#custom-bluetooth,
+#custom-power {
+    color: rgba(255, 255, 255, 0.82);
+}
+
+/* ==========================================
+   HOVER
+   ========================================== */
+
+#network:hover,
+#pulseaudio:hover,
+#backlight:hover,
+#battery:hover,
+#clock:hover,
+#custom-bluetooth:hover,
+#custom-power:hover {
+    background: rgba(255, 255, 255, 0.09);
+    border-radius: 7px;
+}
+
+/* ==========================================
+   BATERÍA
+   ========================================== */
+
+#battery.warning {
+    color: #e5c07b;
+}
+
+#battery.critical:not(.charging) {
+    color: #e06c75;
+}
+
+/* ==========================================
+   BLUETOOTH
+   ========================================== */
+
+#custom-bluetooth {
+    color: #61afef;
+}
+
+#custom-bluetooth:hover {
+    color: #ffffff;
+}
+
+/* ==========================================
+   POWER
+   ========================================== */
+
+#custom-power {
+    color: #e06c75;
+    padding-right: 14px;
+}
+
+/* ==========================================
+   TOOLTIPS
+   ========================================== */
+
+tooltip {
+    background: rgba(15, 15, 20, 0.88);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 9px;
+}
+
+tooltip label {
+    color: #ffffff;
+}

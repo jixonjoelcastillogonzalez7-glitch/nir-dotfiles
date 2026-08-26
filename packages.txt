@@ -1,0 +1,15 @@
+alacritty
+bluez
+bluez-utils
+brightnessctl
+fuzzel
+mako
+networkmanager
+niri
+pipewire
+playerctl
+power-profiles-daemon
+swaybg
+swaylock
+waybar
+wireplumber
